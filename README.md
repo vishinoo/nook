@@ -2,6 +2,17 @@
 
 A cosy pixel-art pet house for iPhone, with home-screen widgets. You start with Miso the cat, invite new friends who knock on the door, and watch them live together. They hang out, play, prank each other, remember everything, and slowly grow their own personalities. There are 12 minigames for earning coins. Pets never die.
 
+<p align="center">
+  <img src="docs/store/screens/1-house.png" width="200" alt="The pet house">
+  <img src="docs/store/screens/3-new-friend.png" width="200" alt="A new friend arrives">
+  <img src="docs/store/screens/4-games.png" width="200" alt="Minigames">
+</p>
+<p align="center">
+  <img src="docs/screens/widgets-day.png" width="620" alt="Home-screen widgets">
+</p>
+
+One game, two shells: a single HTML file runs both as the browser preview and inside the iPhone app, with native WidgetKit widgets fed through a shared App Group.
+
 App Store screenshots are in [docs/store/screens](docs/store/screens). The release checklist and listing text are in [docs/app-store.md](docs/app-store.md).
 
 ## How it's built
