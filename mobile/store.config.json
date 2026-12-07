@@ -1,0 +1,47 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "copyright": "2026 Nook",
+    "categories": [
+      [
+        "GAMES",
+        "GAMES_SIMULATION",
+        "GAMES_CASUAL"
+      ],
+      "ENTERTAINMENT"
+    ],
+    "release": {
+      "automaticRelease": true,
+      "phasedRelease": false
+    },
+    "info": {
+      "en-CA": {
+        "title": "Nook- Pixel Pets",
+        "subtitle": "Cozy house full of pixel pets",
+        "description": "Nook is a tiny pixel house full of pets that live their own lives.\n\nStart with Miso the cat. Earn coins, invite a new friend, and wait for the knock at the door. You won't know who it is until they walk in. Collect all nine: a cat, a bunny, a frog, a bear, a dog, a penguin, a fox, an owl and a pig.\n\nYour pets have personalities that grow. Every hug, game, prank and shove is remembered, and over time it shapes who they love, who they're wary of and who they become. They throw tea parties, play video games on the sofa, prank each other with whoopee cushions, draw moustaches on sleeping friends, play fetch and ping pong, work from home, paint pictures for the walls, go for walks and come back with presents.\n\nStrange things happen, too. The police knock looking for a missing man. Pizza Pete rewards loyal customers. A raccoon raids the bowl at night. Mail arrives with surprises, maybe even a new video game. There are secrets to discover.\n\nLook after them: feed them, clean up after them, put them to bed. Nobody ever dies. A neglected pet just gets a bit sick and sad until you make it right.\n\nPlay 17 quick minigames around the house to earn coins: a platformer and a racer on the TV, piano lessons, ping pong, memory, fishing, cooking (6 recipes), the stick dojo, weightlifting, penalty kicks, a dance party, tax day, vacuuming, spider squishing, hide and seek and more.\n\nThe house runs on its own clock (a pet day passes every 20 minutes), and your pets can go to sleep when you do. Add a widget to see what they're up to without opening the app.\n\nNo ads. No accounts. No data collected.",
+        "keywords": [
+          "virtual pet",
+          "tamagotchi",
+          "pixel",
+          "cozy",
+          "cute",
+          "pets",
+          "house",
+          "widget",
+          "minigames",
+          "cat",
+          "bunny",
+          "dog",
+          "retro",
+          "friends"
+        ],
+        "promoText": "Invite pets to your little pixel house, then watch them hang out, play, prank each other and make friends. Peek in any time from your home screen.",
+        "releaseNotes": "Welcome to Nook!",
+        "supportUrl": "https://nookpets.expo.app",
+        "marketingUrl": "https://nookpets.expo.app",
+        "privacyPolicyUrl": "https://nookpets.expo.app/privacy/"
+      }
+    },
+    "version": "1.0.0"
+  }
+}

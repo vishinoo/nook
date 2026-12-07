@@ -1,0 +1,74 @@
+{
+  "expo": {
+    "name": "Nook",
+    "slug": "nook",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.vishnukrish.nook",
+      "buildNumber": "3",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "UIRequiresFullScreen": true,
+        "LSApplicationCategoryType": "public.app-category.simulation-games"
+      },
+      "entitlements": {
+        "com.apple.security.application-groups": [
+          "group.com.vishnukrish.nook"
+        ]
+      },
+      "privacyManifests": {
+        "NSPrivacyTracking": false,
+        "NSPrivacyTrackingDomains": [],
+        "NSPrivacyCollectedDataTypes": [],
+        "NSPrivacyAccessedAPITypes": [
+          {
+            "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategoryUserDefaults",
+            "NSPrivacyAccessedAPITypeReasons": [
+              "CA92.1",
+              "1C8F.1"
+            ]
+          }
+        ]
+      },
+      "appleTeamId": "4DLD37GJ2N"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "backgroundColor": "#cde7b8"
+        }
+      ],
+      "expo-status-bar",
+      "@bacons/apple-targets"
+    ],
+    "extra": {
+      "eas": {
+        "build": {
+          "experimental": {
+            "ios": {
+              "appExtensions": [
+                {
+                  "bundleIdentifier": "com.vishnukrish.nook.widget",
+                  "targetName": "NookWidgets",
+                  "entitlements": {
+                    "com.apple.security.application-groups": [
+                      "group.com.vishnukrish.nook"
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "projectId": "03996ad3-c1b7-44e3-9266-c9e7e74be432"
+      }
+    }
+  }
+}

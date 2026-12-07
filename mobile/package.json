@@ -1,0 +1,22 @@
+{
+  "name": "nook",
+  "version": "1.0.0",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "game": "node scripts/build-game.js",
+    "start": "npm run game && expo start",
+    "build:ios": "npm run game && EAS_NO_VCS=1 eas build -p ios --profile production",
+    "submit:ios": "EAS_NO_VCS=1 eas submit -p ios --profile production --latest"
+  },
+  "dependencies": {
+    "@bacons/apple-targets": "^5.0.0",
+    "expo": "^57.0.9",
+    "expo-splash-screen": "~57.0.11",
+    "expo-status-bar": "~57.0.1",
+    "react": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-webview": "13.16.1"
+  }
+}
